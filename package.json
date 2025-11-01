@@ -1,0 +1,27 @@
+{
+  "name": "ai-pr-reviewer",
+  "version": "1.0.0",
+  "description": "AI-powered GitHub Pull Request reviewer using microsoft/codereviewer model via Hugging Face",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/index.js"
+  },
+  "keywords": [
+    "github",
+    "pull-request",
+    "code-review",
+    "ai",
+    "huggingface",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/rest": "^20.0.2",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5"
+  }
+}
+
